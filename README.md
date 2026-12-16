@@ -8,39 +8,17 @@ Plataforma para organizar casamentos. O casal monta a lista por família, envia 
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-38429a)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-575c82)
 
-![Página inicial do EverAfter](docs/imagens/inicio.png)
+![Resumo do casamento com 37 pessoas confirmadas entre 61 convidados](docs/imagens/resumo.png)
 
-## Telas
+Cada flor é um convidado confirmado, cada botão verde é alguém que ainda não respondeu e cada círculo vazio é quem não vai.
 
-### Resumo das respostas
-
-Cada flor é um convidado confirmado, cada botão verde é alguém que ainda não respondeu e cada círculo vazio é quem não vai. A contagem de adultos, crianças e bebês sai pronta para o buffet.
-
-![Resumo com 37 pessoas confirmadas entre 61 convidados](docs/imagens/resumo.png)
-
-### Convidados por família
-
-Busca por nome, filtro por situação, restrições alimentares e recados no mesmo lugar.
-
-![Lista de convidados agrupada por família](docs/imagens/convidados.png)
-
-### Convite com link próprio
-
-O link vai por WhatsApp, por e-mail ou copiado. Gerar um novo invalida o anterior.
-
-![Janela para compartilhar o convite de uma família](docs/imagens/compartilhar.png)
-
-### O que o convidado vê
+## O que o convidado vê
 
 | Convite | Confirmação de presença |
 |:---:|:---:|
-| <img src="docs/imagens/convite-celular.png" alt="Convite aberto no celular" width="300"> | <img src="docs/imagens/resposta-celular.png" alt="Formulário de confirmação no celular" width="300"> |
+| <img src="docs/imagens/convite-celular.png" alt="Convite aberto no celular" width="280"> | <img src="docs/imagens/resposta-celular.png" alt="Formulário de confirmação no celular" width="280"> |
 
-### Programação do dia
-
-![Programação com cerimônia, aperitivos, jantar e pista de dança](docs/imagens/programacao.png)
-
-<sub>Capturas da aplicação em execução, com nomes e dados fictícios.</sub>
+<sub>Capturas da aplicação em execução, com dados fictícios.</sub>
 
 ## Funcionalidades
 
@@ -111,8 +89,6 @@ Crie uma conta e abra o Mailpit: o e-mail de confirmação chega lá.
 ## API
 
 A documentação interativa fica no Swagger, disponível só no ambiente de desenvolvimento.
-
-![Documentação da API no Swagger](docs/imagens/swagger.png)
 
 ## Segurança
 
