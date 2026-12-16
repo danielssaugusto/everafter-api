@@ -1,0 +1,14 @@
+# Chaves fixas e públicas, válidas somente para os testes.
+everafter:
+  public-url: http://localhost:5173
+  security:
+    jwt-secret: dGVzdC1rZXktand0LTMyLWJ5dGVzLTAxMjM0NTY3ODk=
+    encryption-key: dGVzdC1rZXktYWVzLTMyLWJ5dGVzLTAxMjM0NTY3ODk=
+    link-secret: dGVzdC1rZXktbG5rLTMyLWJ5dGVzLTAxMjM0NTY3ODk=
+    refresh-reuse-grace: 0s
+    secure-cookies: true # fixo, para não depender do .env de quem roda os testes
+    max-failed-logins: 3
+    rate-limit:
+      auth-per-minute: 100000
+      public-per-minute: 100000
+      general-per-minute: 100000

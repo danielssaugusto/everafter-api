@@ -1,0 +1,20 @@
+# Segredos
+.env
+*.pem
+*.key
+
+# Java / Gradle
+.gradle/
+build/
+!backend/gradle/wrapper/gradle-wrapper.jar
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDEs e sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store

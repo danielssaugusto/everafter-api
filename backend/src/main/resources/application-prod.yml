@@ -1,0 +1,3 @@
+server:
+  # O Nginx é a única porta de entrada e sobrescreve X-Forwarded-For.
+  forward-headers-strategy: native
